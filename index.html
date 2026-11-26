@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>⚡ 霍格華茲魔法學院 - 學院介紹</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* 哈利波特魔法學院主題自定義樣式 */
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #F4F1EA; /* 復古羊皮紙色底色 */
+            color: #2C2C35; /* 沉穩深色字體 */
+        }
+
+        h1, h2, h3, .navbar-brand, .card-title {
+            font-family: 'Cinzel', 'Noto Sans TC', serif; 
+        }
+
+        section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            color: #7A0010; 
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+
+        /* 導覽列：魔法學院深色風格 */
+        .navbar {
+            background-color: #1A1A24 !important;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .navbar-brand {
+            color: #D4AF37 !important; 
+            font-size: 1.3rem;
+            letter-spacing: 1.5px;
+        }
+
+        .nav-link {
+            color: #E2D9C5 !important;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #D4AF37 !important;
+        }
+
+        /* 魔法風卡片 */
+        .card {
+            border: 2px solid #D4AF37;
+            background-color: #FAF8F5;
+            border-radius: 1rem !important;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 25px rgba(122, 0, 16, 0.2) !important;
+        }
+
+        /* 手風琴樣式 */
+        .accordion-item {
+            border: 1px solid #D4AF37;
+            margin-bottom: 1rem;
+            border-radius: 0.75rem !important;
+            overflow: hidden;
+            background-color: #FAF8F5;
+        }
+
+        .accordion-button {
+            background-color: #EFECE6;
+            color: #7A0010;
+            font-weight: 700;
+        }
+
+        .accordion-button:not(.collapsed) {
+            background-color: #7A0010;
+            color: #FFFFFF;
+            box-shadow: none;
+        }
+
+        /* 輪播圖外框 */
+        #hpCarousel {
+            border-radius: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            border: 3px solid #D4AF37;
+        }
+    </style>
+  </head>
+  <body>
+
+    <!-- 1. Navbar 導覽列 -->
+    <nav class="navbar navbar-expand-lg sticky-top navbar-dark">
+      <div class="container">
+          <a class="navbar-brand fw-bold" href="#home">
+              ⚡ HOGWARTS 魔法學院
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="切換導覽選單">
+              <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNavbar">
+              <ul class="navbar-nav ms-auto">
+                  <li class="nav-item"><a class="nav-link" href="#home">首頁</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#about">學院簡介</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#carousel">霍格華茲風光</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#features">師資介紹</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#faq">魔法Q&A</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#contact">貓頭鷹通訊</a></li>
+              </ul>
+          </div>
+      </div>
+    </nav>
+
+    <!-- 2. 首頁 Hero 區塊 -->
+    <section id="home" class="text-center py-5">
+        <div class="container">
+            <p class="mb-2 text-uppercase fw-bold" style="color: #7A0010; letter-spacing: 2px;">⚡ Draco Dormiens Nunquam Titillandus ⚡</p>
+            <h1 class="display-4 fw-bold mb-3" style="color: #1A1A24;">
+                歡迎來到霍格華茲魔法與巫術學院
+            </h1>
+            <p class="lead mb-4 text-secondary">
+                拿起你的魔杖，騎上掃帚，一同探索充滿神祕與奇蹟的巫師世界！
+            </p>
+            <div class="p-4 rounded-4 mx-auto shadow-sm" style="max-width: 650px; background-color: #1A1A24; color: #D4AF37;">
+                <img src="images/Hogwarts_coa.jpg" class="img-fluid rounded-3" alt="霍格華茲校徽" style="max-height: 200px; object-fit: cover;">
+                <p class="mt-3 mb-0 fw-medium">
+                    「Draco dormiens nunquam titillandus——霍格華茲校訓」
+                </p>
+            </div>
+            <a href="#about" class="btn rounded-pill mt-4 px-4 text-white" style="background-color: #7A0010; border: none;">
+                探索神祕學院 ↓
+            </a>
+        </div>
+    </section>
+
+    <!-- 3. 學院簡介 -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">霍格華茲簡介</h2>
+            <div class="row align-items-center g-4">
+                <div class="col-12 col-md-5 text-center">
+                    <div class="rounded-4 p-5 shadow-sm border border-warning" style="background-color: #FAF8F5;">
+                        <div style="font-size: 80px;">🏰✨</div>
+                        <p class="mb-0 fw-bold mt-2" style="color: #7A0010;">School of Witchcraft and Wizardry</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-7">
+                    <h3 class="fw-bold mb-3" style="color: #7A0010;">傳承千年的巫師搖籃</h3>
+                    <p>
+                        霍格華茲由四位偉大的巫師：葛萊芬多、赫夫帕夫、雷文克勞和史萊哲林共同創立。城堡內充滿會移動的樓梯、會說話的畫像，以及無盡的魔法祕密。
+                    </p>
+                    <p>
+                        在這裡，年輕的小巫師們將學習魔咒學、變形學、黑魔法防禦術與魔藥學，展開一場改變一生的奇幻旅程。
+                    </p>
+                    <a href="#features" class="btn rounded-pill px-4 border" style="background-color: #EFECE6; color: #7A0010;">
+                        認識師資
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. 輪播圖 (Carousel) -->
+    <section id="carousel" class="container my-5">
+        <h2 class="text-center mb-4" style="color: #7A0010;"> 探索霍格華茲風光</h2>
+        <div id="hpCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#hpCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="第 1 張"></button>
+                <button type="button" data-bs-target="#hpCarousel" data-bs-slide-to="1" aria-label="第 2 張"></button>
+                <button type="button" data-bs-target="#hpCarousel" data-bs-slide-to="2" aria-label="第 3 張"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="text-center p-5" style="background-color: #2C2C35; color: #E2D9C5;">
+                        <img src="images/Dhogwarts.webp" class="img-fluid rounded-3" alt="霍格華茲" style="max-height: 200px; object-fit: cover;">
+                        <h5 class="mt-3 fw-bold text-warning">宏偉與充滿歷史的建築</h5>
+                        <p class="text-light">孕育無數優秀巫師與女巫的教育場所。</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="text-center p-5" style="background-color: #1A1A24; color: #E2D9C5;">
+                        <img src="images/4267964.jpg" class="img-fluid rounded-3" alt="魁地奇球場" style="max-height: 200px; object-fit: cover;">
+                        <h5 class="mt-3 fw-bold text-warning">魁地奇球場</h5>
+                        <p class="text-light">勇敢的巫師們騎著疾風掃帚爭奪金色飛賊的榮耀競技場。</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="text-center p-5" style="background-color: #3A1C24; color: #E2D9C5;">
+                        <img src="images/PM-Illustration-TheGreatHall.webp" class="img-fluid rounded-3" alt="大廳/餐廳" style="max-height: 200px; object-fit: cover;">
+                        <h5 class="mt-3 fw-bold text-warning">宏偉的餐廳與魔法天花板</h5>
+                        <p class="text-light">四大學院用餐與分類帽儀式舉辦的歷史場地。</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#hpCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">上一張</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#hpCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">下一張</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- 5. 師資介紹 -->
+    <section id="features" class="container my-5">
+        <h2 class="text-center mb-4" style="color: #7A0010;">霍格華茲師資介紹</h2>
+        
+        <div class="row justify-content-center g-3">
+            
+            <div class="col-12 col-sm-6 col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="images/McGonagall.jpg" class="img-fluid rounded-3" alt="米奈娃·麥格" style="max-height: 160px; object-fit: cover;">
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold" style="color: #740001;">米奈娃·麥格 (Minerva McGonagall)</h6>
+                        <p class="card-text text-secondary small">
+                            葛萊芬多學院院長。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="images/Sprout.jpeg" class="img-fluid rounded-3" alt="帕莫娜·芽菜" style="max-height: 160px; object-fit: cover;">
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold" style="color: #ECB939;">帕莫娜·芽菜 (Pomona Sprout)</h6>
+                        <p class="card-text text-secondary small">
+                            赫夫帕夫學院院長。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="images/Flitwick.jpeg" class="img-fluid rounded-3" alt="菲力·孚立維" style="max-height: 160px; object-fit: cover;">
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold" style="color: #0E1A40;">菲力·孚立維 (Filius Flitwick)</h6>
+                        <p class="card-text text-secondary small">
+                            雷文克勞學院院長。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="images/Severus_snape.jpg" class="img-fluid rounded-3" alt="賽佛勒斯·石內卜" style="max-height: 160px; object-fit: cover;">
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold" style="color: #1D7869;">賽佛勒斯·石內卜 (Severus Snape)</h6>
+                        <p class="card-text text-secondary small">
+                            史萊哲林學院院長。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- 結尾的 row -->
+    </section>
+
+    <!-- 彈出視窗按鈕 (Modal Trigger) -->
+    <div class="text-center my-4">
+        <button type="button" class="btn text-white px-4 py-2 rounded-pill shadow-sm fw-bold" style="background-color: #D4AF37; color: #1A1A24 !important;" data-bs-toggle="modal" data-bs-target="#hpModal">
+            📜 點擊查看「分類帽的秘密」
+        </button>
+    </div>
+
+    <!-- 6. Modal 彈出視窗 -->
+    <div class="modal fade" id="hpModal" tabindex="-1" aria-labelledby="hpModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-2 border-warning rounded-4" style="background-color: #FAF8F5;">
+                <div class="modal-header" style="background-color: #1A1A24; color: #D4AF37;">
+                    <h5 class="modal-title fw-bold" id="hpModalLabel">
+                        🧙‍♂️ 分類帽的悄悄話
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="關閉"></button>
+                </div>
+                <div class="modal-body text-center py-4">
+                    <img src="images/Sorting_Hat.webp" class="img-fluid rounded-3" alt="分類帽" style="max-height: 200px; object-fit: cover;">
+                    <p class="fw-bold" style="color: #7A0010;">「也許屬於葛萊芬多，那裡有勇氣的化身……」</p>
+                    <p class="text-secondary small">每位新生入學時，都必須戴上這頂歷史悠久的分類帽，決定你將歸屬的學院榮譽！</p>
+                </div>
+                <div class="modal-footer border-0 justify-content-center">
+                    <button type="button" class="btn rounded-pill px-4 text-white" style="background-color: #7A0010;" data-bs-dismiss="modal">我知道了</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7. 常見問題 FAQ (Accordion) -->
+    <section id="faq" class="container my-5">
+        <h2 class="text-center mb-4" style="color: #7A0010;">霍格華茲新生 Q&A</h2>
+        <div class="accordion" id="hpFAQ">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1" aria-expanded="true" aria-controls="q1">
+                        🪄 如何抵達霍格沃茲魔法學院？
+                    </button>
+                </h2>
+                <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#hpFAQ">
+                    <div class="accordion-body text-secondary">
+                        請前往倫敦國王十字車站（King's Cross Station），勇敢地朝第 9 月台與第 10 月台之間的紅磚牆衝過去即可！
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2" aria-expanded="false" aria-controls="q2">
+                        🦉 新生可以攜帶哪些寵物入學？
+                    </button>
+                </h2>
+                <div id="q2" class="accordion-collapse collapse" data-bs-parent="#hpFAQ">
+                    <div class="accordion-body text-secondary">
+                        根據校規，新生可以選擇攜帶一隻貓頭鷹（用於送信）、一隻貓、老鼠或是蟾蜍。
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3" aria-expanded="false" aria-controls="q3">
+                        ⚡ 四大學院是如何分配的？
+                    </button>
+                </h2>
+                <div id="q3" class="accordion-collapse collapse" data-bs-parent="#hpFAQ">
+                    <div class="accordion-body text-secondary">
+                        由具有千年歷史的「分類帽」根據每個學生的特質與內心渴望來判定所屬學院。
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Google 表單 (Form 嵌入) -->
+    <section id="contact" class="container my-5">
+        <h2 class="text-center mb-3" style="color: #7A0010;">貓頭鷹通訊與留言</h2>
+        <p class="text-center mb-4 text-secondary">
+            向霍格華茲傳送您的入學申請或魔法問題！
+        </p>
+        <div class="row justify-content-center">
+            <div class="col-12 col-lg-10">
+                <div class="ratio ratio-4x3 shadow-sm rounded-4 overflow-hidden border border-warning">
+                    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeTfFliQ__DCd9WNTAlgjnTo4g_8FqfunmQW2PEr4yD22SI1g/viewform?usp=publish-editor" title="貓頭鷹通訊表單">載入中…</iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Google 地圖 (Map) -->
+    <section id="map" class="container my-5">
+        <h2 class="text-center mb-3" style="color: #7A0010;">霍格華茲地理位置</h2>
+        <p class="text-center mb-4 text-secondary">
+            蘇格蘭高地某處（受防障魔法保護，麻瓜無法看見）
+        </p>
+        <div class="ratio ratio-16x9 shadow-sm rounded-4 overflow-hidden border border-warning">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8663.98906326423!2d-4.720299720636092!3d57.12001072694002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x488f2138b3a77c91%3A0x1e18f6c3c90a4886!2z6JiH5qC86Jit6auY5Zyw!5e0!3m2!1szh-TW!2stw!4v1793509379500!5m2!1szh-TW!2stw" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+    </section>
+
+    <!-- Bootstrap 5 JavaScript Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
